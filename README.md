@@ -1,122 +1,113 @@
-# <div align="center">👋 Hi, I'm Ujjwal Patil</div>
+# 👋 Ujjwal Patil
 
-<div align="center">
+### AI / ML Engineer | Generative AI | LLM Applications | RAG | Python | FastAPI
 
-### Generative AI & ML Engineer  
-Building Intelligent AI Systems, AI Products & Scalable Full-Stack Applications
+I’m a 2026 Computer Engineering graduate focused on building practical AI/ML and Generative AI applications. I enjoy turning ideas into usable systems by combining Python, LLMs, NLP, RAG pipelines, APIs, databases, and deployment tools.
 
-</div>
-
----
-
-# 🚀 About Me
-
-- 🤖 Focused on **Generative AI, Machine Learning, and Intelligent Systems**
-- 🧠 Building AI-powered applications using **LLMs, APIs, and modern AI workflows**
-- ⚡ Skilled in full-stack development, backend systems, and AI integrations
-- 🔍 Interested in AI agents, NLP, recommendation systems, and AI automation
-- 🌱 Continuously building real-world AI products and scalable systems
+My approach is simple: learn by building, understand the system I’m working on, and use AI-assisted development to move faster while keeping engineering decisions, testing, debugging, and integration intentional.
 
 ---
 
-# 🛠️ Tech Stack
+## 🧠 What I Build
 
-## 💻 Languages
-`Python` `Java` `C` `C++` `JavaScript`
+- **LLM applications** — practical applications built around language models and APIs
+- **RAG systems** — document ingestion, chunking, embeddings, retrieval, and grounded generation
+- **NLP / ML applications** — transformer-based text classification and inference workflows
+- **AI backends** — Python and FastAPI services that connect models with real application workflows
+- **AI-powered developer tools** — applications that turn LLM capabilities into useful developer workflows
 
-## 🌐 Frontend
-`React` `HTML` `CSS` `JavaScript`
+## 🛠️ Core Tech
 
-## ⚙️ Backend & APIs
-`Flask` `FastAPI` `REST APIs` `API Integration`
+**AI / ML:** Generative AI, Large Language Models (LLMs), RAG, NLP, Transformers, Hugging Face, PyTorch, Prompt Engineering
 
-## 🧠 AI / ML
-`OpenAI APIs` `Gemini APIs` `Claude AI` `Prompt Engineering` `LLMs`
+**Languages:** Python, SQL
 
-## 🗄️ Databases
-`MongoDB` `MySQL`
+**Backend & APIs:** FastAPI, Flask, REST APIs, asynchronous programming
 
-## 🧰 Tools & Platforms
-`Git` `GitHub` `Render` `Vercel` `VS Code`
+**Data & Databases:** PostgreSQL, MySQL, SQL Server, Pandas, NumPy
 
----
+**Engineering Tools:** Docker, Git, GitHub, Streamlit, Postman
 
-# 🌟 Featured Projects
-
-
-## 🧠 MoodMate AI — Mental Wellness Assistant
-
-AI-powered emotional wellness platform focused on intelligent support systems and AI-driven interaction experiences.
-
-### Highlights
-- AI-powered conversational workflows
-- Intelligent emotional interaction design
-- Scalable modern web architecture
-- Product-focused AI experience
+**AI Platforms / APIs:** OpenAI API, Google Gemini API
 
 ---
 
-## 🔥 CodeNova AI — Intelligent Code Reviewer
-🔗 https://codenova-ui.onrender.com/
+## 🚀 Featured Projects
 
-AI-powered code review platform that analyzes source code and generates intelligent improvement suggestions using LLM APIs.
+### 📄 DocuChat — RAG Document Q&A Assistant
 
-### Key Features
-- AI-based bug detection & optimization suggestions
-- Structured prompt engineering workflows
-- Backend API architecture for AI processing
-- Real-time response generation
+A Retrieval-Augmented Generation application for asking natural-language questions about uploaded PDF documents.
 
----
+**Focus:** PDF ingestion, document chunking, embeddings, FAISS retrieval, LangChain orchestration, Hugging Face inference, grounded responses, and source-page attribution.
 
-## ✅ Smart Task Manager
-🔗 https://smart-task-manager-ri8k.onrender.com/
-
-Full-stack productivity application with scalable backend systems and responsive UI.
-
-### Features
-- CRUD-based task management
-- Responsive interface
-- Backend API integration
-- Cloud deployment support
+🔗 [Repository](https://github.com/UjjwalPatil01/docuchat)
 
 ---
 
-## 🌿 3D Virtual Herbal Garden
-🔗 https://virtual-herbal-garden-hub.netlify.app/
+### 🔍 CodeNova — AI Code Reviewer
 
-Interactive web-based herbal plant showcase project built with modern frontend technologies.
+An AI-powered code review platform that analyzes source code and generates structured developer feedback using Google Gemini.
 
----
+**Focus:** prompt engineering, LLM integration, Python backend services, API design, structured outputs, authentication, Docker, and deployment workflows.
 
-# 📈 Current Focus
-
-- Generative AI Applications
-- AI Product Engineering
-- Intelligent Automation Systems
-- Full-Stack AI Platforms
-- Production-Ready AI Workflows
+🔗 [Repository](https://github.com/UjjwalPatil01/ai-code-reviewer) · [Live Demo](https://codenova-ui.onrender.com/)
 
 ---
 
-# 🌐 Connect With Me
+### 🧠 MoodMate — Multilingual NLP Sentiment Analysis Platform
 
-- 💼 LinkedIn  
-  https://www.linkedin.com/in/ujjwalpatil-ai
+Team project focused on multilingual and code-mixed sentiment analysis for Marathi text. My contribution centered on the **FastAPI backend, integration of the team’s trained XLM-RoBERTa model, SQL database connectivity, and Supabase authentication**.
 
-- 🌍 Portfolio  
-  https://ujjwal-ai-portfolio.vercel.app
+**Focus:** NLP, transformer inference, backend integration, relational data, and application workflows.
 
-- 🤗 Hugging Face  
-  https://huggingface.co/ujjwalpatil
-
-- 📧 Email  
-  ujjwalpatil163@gmail.com
+🔗 [Repository](https://github.com/MoodMate-WebApp/MoodMate-WebApp)
 
 ---
 
-<div align="center">
+### ✅ Smart Task Manager
 
-### ⚡ Building AI systems that solve real-world problems.
+A Python/Flask task-management application with AI-assisted task-priority classification using Google Gemini.
 
-</div>
+**Focus:** CRUD workflows, Python backend development, AI API integration, and practical AI-assisted development.
+
+🔗 [Repository](https://github.com/UjjwalPatil01/smart-task-manager) · [Live Demo](https://smart-task-manager-ri8k.onrender.com/)
+
+---
+
+## 📚 Research
+
+**AI-Driven Mental Health Detection from Social Media Posts in a Regional Language**  
+Published in the *International Journal of Sciences and Innovation Engineering (IJSCI)*, May 2026.
+
+The work explores transformer-based NLP for regional-language mental-health detection, including XLM-RoBERTa and Selective Layer Freezing.
+
+---
+
+## 🎯 Current Focus
+
+- Generative AI and LLM application engineering
+- Retrieval-Augmented Generation (RAG)
+- AI agents and agentic workflows
+- NLP and transformer-based systems
+- Python backend engineering with FastAPI
+- AWS and cloud-oriented AI learning
+- Building, testing, deploying, and improving practical AI systems
+
+---
+
+## 🤝 Open To
+
+I’m looking for an **entry-level AI/ML or Generative AI opportunity** where I can contribute to practical systems, learn from experienced engineers, and grow through hands-on development.
+
+---
+
+## 🌐 Connect
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/ujjwalpatil-ai)
+- 🌍 [Portfolio](https://ujjwal-ai-portfolio.vercel.app/)
+- 🤗 [Hugging Face](https://huggingface.co/ujjwalpatil)
+- 📧 [Email](mailto:ujjwalpatil163@gmail.com)
+
+---
+
+### ⚡ Learn. Build. Improve. Repeat.
