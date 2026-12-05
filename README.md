@@ -1,113 +1,82 @@
-# 👋 Ujjwal Patil
+# Hi, I'm Ujjwal Patil 👋
 
-### AI / ML Engineer | Generative AI | LLM Applications | RAG | Python | FastAPI
+### Python Developer | Generative AI | LLM Applications
 
-I’m a 2026 Computer Engineering graduate focused on building practical AI/ML and Generative AI applications. I enjoy turning ideas into usable systems by combining Python, LLMs, NLP, RAG pipelines, APIs, databases, and deployment tools.
+I'm a Computer Engineering graduate (2026) interested in Python backend development and practical Generative AI applications.
 
-My approach is simple: learn by building, understand the system I’m working on, and use AI-assisted development to move faster while keeping engineering decisions, testing, debugging, and integration intentional.
-
----
-
-## 🧠 What I Build
-
-- **LLM applications** — practical applications built around language models and APIs
-- **RAG systems** — document ingestion, chunking, embeddings, retrieval, and grounded generation
-- **NLP / ML applications** — transformer-based text classification and inference workflows
-- **AI backends** — Python and FastAPI services that connect models with real application workflows
-- **AI-powered developer tools** — applications that turn LLM capabilities into useful developer workflows
-
-## 🛠️ Core Tech
-
-**AI / ML:** Generative AI, Large Language Models (LLMs), RAG, NLP, Transformers, Hugging Face, PyTorch, Prompt Engineering
-
-**Languages:** Python, SQL
-
-**Backend & APIs:** FastAPI, Flask, REST APIs, asynchronous programming
-
-**Data & Databases:** PostgreSQL, MySQL, SQL Server, Pandas, NumPy
-
-**Engineering Tools:** Docker, Git, GitHub, Streamlit, Postman
-
-**AI Platforms / APIs:** OpenAI API, Google Gemini API
-
----
+I build project-based applications that combine Python APIs with LLMs, retrieval workflows, and NLP. My work includes RAG-based document question answering, Gemini-powered code review, and a team-based sentiment analysis platform.
 
 ## 🚀 Featured Projects
 
 ### 📄 DocuChat — RAG Document Q&A Assistant
 
-A Retrieval-Augmented Generation application for asking natural-language questions about uploaded PDF documents.
+A Python and Streamlit application that lets users ask natural-language questions about uploaded PDF documents.
 
-**Focus:** PDF ingestion, document chunking, embeddings, FAISS retrieval, LangChain orchestration, Hugging Face inference, grounded responses, and source-page attribution.
+- PDF text extraction with page metadata
+- Overlapping text chunking and Sentence Transformers embeddings
+- FAISS similarity search
+- LangChain orchestration and Hugging Face-hosted LLM inference
+- Context-grounded answers with source-page references
 
-🔗 [Repository](https://github.com/UjjwalPatil01/docuchat)
+[View Repository](https://github.com/UjjwalPatil01/docuchat)
 
----
+### 🔍 CodeNova — AI-Powered Code Reviewer
 
-### 🔍 CodeNova — AI Code Reviewer
+An AI code-review application that uses Google's Gemini API through a Python Flask backend to generate structured review feedback.
 
-An AI-powered code review platform that analyzes source code and generates structured developer feedback using Google Gemini.
+- LLM-powered source-code analysis and improvement suggestions
+- Background review processing with Celery and Redis
+- JWT authentication and bcrypt password hashing
+- SQLite-backed review history
+- React interface and Docker Compose
 
-**Focus:** prompt engineering, LLM integration, Python backend services, API design, structured outputs, authentication, Docker, and deployment workflows.
+[Live Demo](https://codenova-ui.onrender.com/) · [View Repository](https://github.com/UjjwalPatil01/ai-code-reviewer)
 
-🔗 [Repository](https://github.com/UjjwalPatil01/ai-code-reviewer) · [Live Demo](https://codenova-ui.onrender.com/)
+### 🧠 MoodMate — NLP Sentiment Analysis Platform
 
----
+A team project involving text-based sentiment analysis and a Python backend.
 
-### 🧠 MoodMate — Multilingual NLP Sentiment Analysis Platform
+- Asynchronous FastAPI services for sentiment-analysis workflows
+- Integration of the team's trained Hugging Face transformer model
+- Request validation and structured inference responses
+- Supabase authentication and PostgreSQL-backed application data
 
-Team project focused on multilingual and code-mixed sentiment analysis for Marathi text. My contribution centered on the **FastAPI backend, integration of the team’s trained XLM-RoBERTa model, SQL database connectivity, and Supabase authentication**.
+[Live Demo](https://mood-mate-web-app.vercel.app/) · [View Repository](https://github.com/MoodMate-WebApp/MoodMate-WebApp)
 
-**Focus:** NLP, transformer inference, backend integration, relational data, and application workflows.
+## 🛠️ Technologies
 
-🔗 [Repository](https://github.com/MoodMate-WebApp/MoodMate-WebApp)
+**Programming:** Python, Java, SQL
 
----
+**Backend:** Flask, FastAPI, REST APIs, Pydantic, Asynchronous Programming
 
-### ✅ Smart Task Manager
+**Generative AI:** RAG, LangChain, Hugging Face, Google Gemini API, Prompt Engineering
 
-A Python/Flask task-management application with AI-assisted task-priority classification using Google Gemini.
+**Databases:** SQLite, PostgreSQL, Supabase
 
-**Focus:** CRUD workflows, Python backend development, AI API integration, and practical AI-assisted development.
+**Developer Tools:** Git, GitHub, Docker, Streamlit, Postman
 
-🔗 [Repository](https://github.com/UjjwalPatil01/smart-task-manager) · [Live Demo](https://smart-task-manager-ri8k.onrender.com/)
+**Project Exposure:** PyTorch, Transformers, Sentence Transformers, FAISS, Redis, Celery
 
----
+## 📚 Current Learning Focus
 
-## 📚 Research
+- Data Structures and Algorithms
+- Python backend development and API design
+- Generative AI and LLM application fundamentals
+- Building, testing, and improving practical AI applications
 
-**AI-Driven Mental Health Detection from Social Media Posts in a Regional Language**  
-Published in the *International Journal of Sciences and Innovation Engineering (IJSCI)*, May 2026.
+## 📖 Research
 
-The work explores transformer-based NLP for regional-language mental-health detection, including XLM-RoBERTa and Selective Layer Freezing.
+**AI-Driven Mental Health Detection from Social Media Posts in a Regional Language**
 
----
+Published in the *International Journal of Scientific Research in Computer Science & Engineering (IJSCI)*, May 2026.
 
-## 🎯 Current Focus
+## 🤝 Connect
 
-- Generative AI and LLM application engineering
-- Retrieval-Augmented Generation (RAG)
-- AI agents and agentic workflows
-- NLP and transformer-based systems
-- Python backend engineering with FastAPI
-- AWS and cloud-oriented AI learning
-- Building, testing, deploying, and improving practical AI systems
-
----
-
-## 🤝 Open To
-
-I’m looking for an **entry-level AI/ML or Generative AI opportunity** where I can contribute to practical systems, learn from experienced engineers, and grow through hands-on development.
-
----
-
-## 🌐 Connect
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/ujjwalpatil-ai)
-- 🌍 [Portfolio](https://ujjwal-ai-portfolio.vercel.app/)
-- 🤗 [Hugging Face](https://huggingface.co/ujjwalpatil)
-- 📧 [Email](mailto:ujjwalpatil163@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/ujjwalpatil-ai)
+- [Portfolio](https://ujjwal-ai-portfolio.vercel.app/)
+- [Hugging Face](https://huggingface.co/ujjwalpatil)
+- [Email](mailto:ujjwalpatil163@gmail.com)
 
 ---
 
-### ⚡ Learn. Build. Improve. Repeat.
+*Learn. Build. Improve. Repeat.*
