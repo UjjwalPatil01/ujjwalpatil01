@@ -25,7 +25,7 @@ A Python and Streamlit application that lets users ask natural-language question
 An AI code-review application that uses Google's Gemini API through a Python Flask backend to generate structured review feedback.
 
 - LLM-powered source-code analysis and improvement suggestions
-- Background review processing with Celery and Redis
+- Optional background review processing with Celery and Redis when configured
 - JWT authentication and bcrypt password hashing
 - SQLite-backed review history
 - React interface and Docker Compose
